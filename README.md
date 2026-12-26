@@ -1,16 +1,18 @@
-## Hi there 👋
+# Arkadiusz Kwas — AI Product Builder & Energy Engineering (EVEnergy, Poland)
 
-<!--
-**Malibos/Malibos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical AI products, multi-agent operational systems, and battery/energy engineering tools.
 
-Here are some ideas to get you started:
+## Live projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is |
+| --- | --- |
+| **[SuriMo](https://surimo.ph/ph?lang=en)** | Free, no-login AI scam & phishing checker for SMS and chat messages in the Philippines (Tagalog + English), built with Cloudflare Workers & Next.js. |
+| **[AI Sky](https://aisky.me)** | AI implementation and voice/chat digital solutions. |
+| **[Monte Lux](https://monteluxe.me)** | WhatsApp AI concierge experience for hospitality/travel. |
+| **[EVEnergy](https://evenergy.app)** | Battery Energy Storage Systems (BESS), V2X, and Li-ion battery engineering & recycling (Poland / EU). |
+| **[Battery Flow PH](https://github.com/Malibos/battery-passport)** | Mobile PWA demo of an EU 2023/1542 battery passport & 8-stage lithium battery chain-of-custody tracking. |
+
+## Links
+
+- X: [@lion0shop](https://x.com/lion0shop)
+- SuriMo: [surimo.ph](https://surimo.ph/ph?lang=en)
